@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Museum Interaktif Rekayasa Naval – Tim O2N</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Judul dan petunjuk kontrol -->
+  <div id="hd">
+    <h1>Museum Interaktif Rekayasa Naval</h1>
+    <p>Enam kapal perang Perang Dunia II · seret untuk menoleh, WASD untuk bergerak, Space untuk naik dan Ctrl kiri untuk turun, Z/X atau gulir untuk zoom · klik kapal untuk mengunci kamera, Esc untuk melepas · F11 untuk masuk/keluar mode fullscreen</p>
+  </div>
+
+  <!-- Panel info kapal (diisi oleh js/app.js) dan bilah tombol -->
+  <div id="pn" class="off" aria-live="polite"></div>
+  <div id="bar"></div>
+
+  <!-- three.js r128 dari berkas lokal js/three.min.js, aplikasi jalan tanpa internet. -->
+  <script src="js/three.min.js"></script>
+
+  <!-- Model 3D hasil konversi. Untuk menambah kapal: tambahkan satu baris script di sini (lihat README.md). -->
+  <script src="models/yamato.js"></script>
+  <script src="models/iowa.js"></script>
+  <script src="models/bismarck.js"></script>
+  <script src="models/vanguard.js"></script>
+  <script src="models/roma.js"></script>
+  <script src="models/dunkerque.js"></script>
+
+  <!-- Data kapal harus dimuat sebelum logika aplikasi -->
+  <script src="js/ships-data.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
