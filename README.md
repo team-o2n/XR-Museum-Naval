@@ -1,9 +1,11 @@
 # Museum Interaktif Rekayasa Naval
 
 Proyek UAS Rekayasa Sistem Multimedia, jalur **XR berbasis Web**, **Tim O2N (Kelompok 12)**.
-Anggota: Cendawan Ode Fortuna Kusyono,
-         Krisna Pidiansyah, 
-         Adzkia Ramadhiatna Althofa.
+Anggota:
+| Nama | NPM |
+| Cendawan Ode Fortuna Kusyono | 237006153 |
+| Krisna Pidiansyah | 237006163 |
+| Adzkia Ramadhiatna Althofa | 237006180 |
 
 Aula museum 3D melingkar tempat enam kapal perang Perang Dunia II tersusun setengah lingkaran:
 IJN Yamato, USS Iowa, KMS Bismarck, RN Roma, HMS Vanguard, FR Dunkerque.
