@@ -3,6 +3,7 @@
 Proyek UAS Rekayasa Sistem Multimedia, jalur **XR berbasis Web**, **Tim O2N (Kelompok 12)**.
 Anggota:
 | Nama | NPM |
+|---|---|
 | Cendawan Ode Fortuna Kusyono | 237006153 |
 | Krisna Pidiansyah | 237006163 |
 | Adzkia Ramadhiatna Althofa | 237006180 |
