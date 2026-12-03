@@ -1,6 +1,6 @@
 # Museum Interaktif Rekayasa Naval
 
-Proyek UAS Rekayasa Sistem Multimedia, jalur **XR berbasis Web**, **Tim O2N (Kelompok 12)**.
+Proyek UAS Rekayasa Sistem Multimedia Universitas Siliwangi 2026, **XR berbasis Web**, **Tim O2N (Kelompok 12)**.
 Anggota:
 | Nama | NPM |
 |---|---|
